@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.EdgeLightning" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/window_bg</item>
+    </style>
+    <style name="Theme.EdgeLightning.Lock" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>
